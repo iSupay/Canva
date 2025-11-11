@@ -1,0 +1,175 @@
+:root {
+  --bg: #f5f7fa;
+  --panel: #ffffff;
+  --accent: #4a6fa5;
+  --accent-hover: #365782;
+  --text: #333;
+  --radius: 12px;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+header.toolbar {
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+header.toolbar h2 {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu-opciones {
+  display: flex;
+  gap: 10px;
+}
+
+.menu-opciones button {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--accent);
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.menu-opciones button:hover {
+  background: var(--accent-hover);
+  color: white;
+  transform: translateY(-2px);
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.canvas {
+  background: white;
+  border: 3px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Panel lateral */
+.opciones-elemento {
+  position: absolute;
+  right: 20px;
+  top: 100px;
+  width: 260px;
+  background: var(--panel);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.opciones-elemento h3 {
+  text-align: center;
+  color: var(--accent);
+  font-size: 18px;
+}
+
+.imagen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.imagen-seleccionada {
+  width: 120px;
+  height: 120px;
+  background-color: #e9ecef;
+  border-radius: var(--radius);
+  background-size: cover;
+  background-position: center;
+  box-shadow: var(--shadow);
+}
+
+.imagen label {
+  background: var(--accent);
+  color: white;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.imagen label:hover {
+  background: var(--accent-hover);
+}
+
+#seleccionar_imagen {
+  display: none;
+}
+
+.grupo-opcion {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.grupo-opcion label {
+  font-size: 14px;
+  color: #555;
+}
+
+input[type="color"] {
+  height: 40px;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+.tipo-dibujo {
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.tipo-dibujo span {
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: var(--accent);
+}
+
+.tipo-dibujo label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
